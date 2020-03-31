@@ -1,0 +1,24 @@
+== Master thesis' Wiki ==
+
+<<toc>>
+
+=== Introduction ===
+This master thesis focuses on the emulation of overland flow models. For this purpose the open source software //FullSWOF_2D-v.1.07.00// was used. A //GNU Octave package// [[https://bitbucket.org/binello7/fswof2d|fswof2d]] with useful functions was developed in order to interact with //FullSWOF_2D//. The functions included in the package are (2018/01/02):
+
+  * csec_channel2lvlsym: generate a two levels trapezoidal cross-section
+  * extrude_csec: given a x-z cross-section profile, extrude it along the specified y-axis (**enhance: function handle argument**)
+  * plot_topo
+  * center2node
+  * node2center
+  * dataconvert
+  * topo2file
+  * huv2file
+  * params2file
+  * read_params
+  * huvIC (**not implemented yet**)
+  * matplotlib_cm (**include it here?**)
+
+=== Wiki Contents ===
+<<toc / 1>>
+
+

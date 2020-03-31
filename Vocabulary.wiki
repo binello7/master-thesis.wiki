@@ -1,0 +1,7 @@
+= Vocabulary =
+
+== Important Acronyms ==
+|Acronym   |Example                                |Stands for|
+|----------|---------------------------------------|----------|
+|ADI       |ADI-type flood model                   |???       |
+

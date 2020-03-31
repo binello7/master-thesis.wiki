@@ -1,0 +1,43 @@
+= Questions =
+
+== Writing ==
+* How many appendices (A, B, C?..)? How to separate them? Chapter 1 -> A, Chapter 2 -> B, Chapter 4 -> C?
+* 
+
+== Tasks ==
+* Perform simulations with Coimbra topography?
+** No, not within the master thesis
+* Write report about weir experiment?
+** Yes, done
+* Perform simulations with Matthew's topography?
+** No, not within the master thesis
+----
+
+== Ubuntu ==
+* Didn't manage to correct problem with gl2ps
+* How to allow Octave to perform calculation in parallel? (just one CPU at a time is doing them)
+* How to render Markdown files?
+** With //Atom// for example. Some text editors have plug-ins for conversion to //html// or //pdf//
+* Downloaded paraview.tar. How to set it up?
+** Better to install it with {{{sudo apt-get install paraview}}}
+* Better to use Python-32_bits or Python-64_bits?
+** On 64-bits computer better 64-bits version (optimized)
+
+----
+
+== Programming ==
+* What is verbose?
+** Verbose prints a lot of details and information. Results of many actions, which are usually not printed, will be printed on the terminal.
+
+=== Octave ===
+* I didn't manage to set inputParser object CaseSensitive to {{{true}}}. Actually I did manage (it says {{{true}}}) but the function still doesn't recognize the difference
+* How to write the help for a function? Which is the correct syntax? How to see examples of this?
+** Type {{{type OctaveFunctionName}}} to see examples of documentation/help and how they are written
+
+=== Python ===
+* How to elementwise sum two lists with same length?
+** Use the {{{Numpy}}} package 
+
+=== Mercurial ===
+* How to add a locally added file to the repository?
+** Use the command {{{hg add filename}}}
